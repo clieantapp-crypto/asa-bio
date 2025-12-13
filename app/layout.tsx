@@ -1,8 +1,10 @@
 import type React from "react"
 import type { Metadata } from "next"
+import Script from "next/script"
 import "./globals.css"
+
 export const metadata: Metadata = {
-  title: "رائد الاتصالات والابتكار الرقمي ",
+  title: "رائد الاتصالات والابتكار الرقمي",
   description: "رائد الاتصالات والابتكار الرقمي في الكويت. جميع روابطنا في مكان واحد.",
   icons: {
     icon: [
@@ -22,7 +24,7 @@ export const metadata: Metadata = {
     apple: "/apple-icon.png",
   },
   openGraph: {
-    title: "رائد الاتصالات والابتكار الرقمي  ",
+    title: "رائد الاتصالات والابتكار الرقمي",
     description: "رائد الاتصالات والابتكار الرقمي",
     type: "website",
     locale: "ar_KW",
@@ -30,29 +32,32 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
-  verification: {
-    google: "your-google-verification-code",
   },
 }
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode
-}>) {
+}) {
   return (
     <html lang="ar" dir="rtl">
-      <body>
-        {children}
-      </body>
+      <head>
+        {/* Google Ads Tag */}
+        <Script
+          strategy="afterInteractive"
+          src="https://www.googletagmanager.com/gtag/js?id=AW-17099408783"
+        />
+        <Script id="google-ads" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'AW-17099408783');
+          `}
+        </Script>
+      </head>
+      <body>{children}</body>
     </html>
   )
 }
