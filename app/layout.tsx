@@ -1,12 +1,9 @@
 import type React from "react"
 import type { Metadata } from "next"
 import "./globals.css"
-
 export const metadata: Metadata = {
-  title: "رائد الاتصالات والابتكار الرقمي في الكويت - روابط حيوية",
-  description: "زين الكويت - رائد الاتصالات والابتكار الرقمي في الكويت. جميع روابطنا في مكان واحد.",
-  keywords: "زين الكويت, Zain Kuwait, اتصالات, انترنت, باقات, خدمة العملاء",
-  generator: "v0.app",
+  title: "رائد الاتصالات والابتكار الرقمي ",
+  description: "رائد الاتصالات والابتكار الرقمي في الكويت. جميع روابطنا في مكان واحد.",
   icons: {
     icon: [
       {
@@ -26,7 +23,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "رائد الاتصالات والابتكار الرقمي  ",
-    description: "رائد الاتصالات والابتكار الرقمي في الكويت",
+    description: "رائد الاتصالات والابتكار الرقمي",
     type: "website",
     locale: "ar_KW",
   },
