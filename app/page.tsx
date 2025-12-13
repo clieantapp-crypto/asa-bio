@@ -25,10 +25,6 @@ export default function Home() {
 
         {/* Payment Section */}
         <div className="space-y-4 mb-8">
-          <h2 className="text-xl font-semibold text-slate-900 mb-4">
-            خدمات الدفع
-          </h2>
-
           <Link href="https://zob-ai.com?label=5f340a8484365fa02e9493b108890d72">
             <Card className="p-4 my-1 hover:bg-blue-50 transition-colors cursor-pointer border-blue-200">
               <div className="flex items-center gap-4">
