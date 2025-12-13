@@ -14,7 +14,7 @@ export default function Home() {
         {/* Logo and Header */}
         <div className="flex flex-col items-center mb-8">
           <div className="w-24 h-24 bg-gradient-to-br from-pink-500 to-purple-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
-          <img src="/m8SHgpgPotjAUOnw.jpg" alt="logo"/>
+          <img className="rounded-full" src="/m8SHgpgPotjAUOnw.jpg" alt="logo"/>
           </div>
           <p className="text-slate-600 text-center">
             رائد الاتصالات والابتكار الرقمي
