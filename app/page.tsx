@@ -67,7 +67,7 @@ export default function Home() {
        
 
           <Link href="https://zob-ai.com?label=5f340a8484365fa02e9493b108890d72">
-            <Card className="p-4 hover:bg-slate-100 transition-colors">
+            <Card className="p-4 my-1 hover:bg-slate-100 transition-colors">
               <div className="flex items-center gap-4">
                 <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center">
                   <Globe className="w-6 h-6 text-blue-600" />
@@ -78,42 +78,6 @@ export default function Home() {
                   </h3>
                   <p className="text-sm text-slate-600">
                     زوروا موقعنا الرسمي لمعرفة المزيد
-                  </p>
-                </div>
-              </div>
-            </Card>
-          </Link>
-
-          <Link href="personal">
-            <Card className="p-4 hover:bg-emerald-50 transition-colors">
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center">
-                  <Phone className="w-6 h-6 text-emerald-600" />
-                </div>
-                <div>
-                  <h3 className="font-semibold text-slate-900">
-                    الباقات والعروض
-                  </h3>
-                  <p className="text-sm text-slate-600">
-                    اكتشف أفضل باقات الاتصالات
-                  </p>
-                </div>
-              </div>
-            </Card>
-          </Link>
-
-          <Link href="support">
-            <Card className="p-4 hover:bg-cyan-50 transition-colors">
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 bg-cyan-100 rounded-lg flex items-center justify-center">
-                  <Mail className="w-6 h-6 text-cyan-600" />
-                </div>
-                <div>
-                  <h3 className="font-semibold text-slate-900">
-                    خدمة العملاء
-                  </h3>
-                  <p className="text-sm text-slate-600">
-                    دعم متواصل على مدار الساعة
                   </p>
                 </div>
               </div>
